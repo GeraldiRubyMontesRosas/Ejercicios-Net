@@ -1,0 +1,6 @@
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\publish\Nuget.exe
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\publish\Nuget.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\publish\Nuget.deps.json
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\publish\Nuget.runtimeconfig.json
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\publish\Nuget.pdb
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\publish\Newtonsoft.Json.dll

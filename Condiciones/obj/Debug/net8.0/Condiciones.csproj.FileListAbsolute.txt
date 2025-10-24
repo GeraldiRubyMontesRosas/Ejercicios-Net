@@ -1,0 +1,14 @@
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\bin\Debug\net8.0\Condiciones.exe
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\bin\Debug\net8.0\Condiciones.deps.json
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\bin\Debug\net8.0\Condiciones.runtimeconfig.json
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\bin\Debug\net8.0\Condiciones.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\bin\Debug\net8.0\Condiciones.pdb
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\obj\Debug\net8.0\Condiciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\obj\Debug\net8.0\Condiciones.AssemblyInfoInputs.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\obj\Debug\net8.0\Condiciones.AssemblyInfo.cs
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\obj\Debug\net8.0\Condiciones.csproj.CoreCompileInputs.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\obj\Debug\net8.0\Condiciones.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\obj\Debug\net8.0\refint\Condiciones.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\obj\Debug\net8.0\Condiciones.pdb
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\obj\Debug\net8.0\Condiciones.genruntimeconfig.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Condiciones\obj\Debug\net8.0\ref\Condiciones.dll

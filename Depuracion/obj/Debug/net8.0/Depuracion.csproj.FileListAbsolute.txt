@@ -1,0 +1,14 @@
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\obj\Debug\net8.0\Depuracion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\obj\Debug\net8.0\Depuracion.AssemblyInfoInputs.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\obj\Debug\net8.0\Depuracion.AssemblyInfo.cs
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\obj\Debug\net8.0\Depuracion.csproj.CoreCompileInputs.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\bin\Debug\net8.0\Depuracion.exe
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\bin\Debug\net8.0\Depuracion.deps.json
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\bin\Debug\net8.0\Depuracion.runtimeconfig.json
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\bin\Debug\net8.0\Depuracion.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\bin\Debug\net8.0\Depuracion.pdb
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\obj\Debug\net8.0\Depuracion.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\obj\Debug\net8.0\refint\Depuracion.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\obj\Debug\net8.0\Depuracion.pdb
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\obj\Debug\net8.0\Depuracion.genruntimeconfig.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Depuracion\obj\Debug\net8.0\ref\Depuracion.dll

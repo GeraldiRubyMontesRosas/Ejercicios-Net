@@ -1,0 +1,17 @@
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\Nuget.exe
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\Nuget.deps.json
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\Nuget.runtimeconfig.json
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\Nuget.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\Nuget.pdb
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\bin\Release\net8.0\Newtonsoft.Json.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\Nuget.csproj.AssemblyReference.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\Nuget.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\Nuget.AssemblyInfoInputs.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\Nuget.AssemblyInfo.cs
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\Nuget.csproj.CoreCompileInputs.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\Nuget.csproj.Up2Date
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\Nuget.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\refint\Nuget.dll
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\Nuget.pdb
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\Nuget.genruntimeconfig.cache
+C:\Users\rubym\OneDrive\Escritorio\.net\Nuget\obj\Release\net8.0\ref\Nuget.dll
